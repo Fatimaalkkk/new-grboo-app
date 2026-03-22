@@ -1,0 +1,71 @@
+<div class="section-page">  
+<!-- Main container for the quiz page -->
+
+  <div class="section-top">  
+  <!-- Top section that shows the quiz image -->
+
+    <img src="assets/quizpic.png" class="section-img" alt="الاختبار">  
+    <!-- Shows quiz picture from assets folder -->
+
+  </div>
+
+  <div class="section-stats">  
+  <!-- Section that shows quiz results -->
+
+    <div class="section-pill">  
+      ✅ صحيحة: <span id="quiz-correct">0</span>
+    </div>  
+    <!-- Shows number of correct answers (starts at 0) -->
+
+    <div class="section-pill">  
+      ❌ خطأ: <span id="quiz-wrong">0</span>
+    </div>  
+    <!-- Shows number of wrong answers (starts at 0) -->
+
+    <div class="section-pill">  
+      📊 الفهم: <span id="quiz-percentage">0%</span>
+    </div>  
+    <!-- Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <div class="section-card">  
+  <!-- Main white card that contains quiz content -->
+
+    <h2 class="section-title">الاختبار</h2>  
+    <!-- Page title (Quiz) -->
+
+    <div id="quiz-question-area" style="margin-top:16px;">  
+    <!-- Area where question and answers will appear -->
+
+      <p>اضغط ابدأ</p>  
+      <!-- Default text before starting quiz -->
+
+    </div>
+
+    <div class="section-actions">  
+    <!-- Buttons section -->
+
+      <button class="section-action-btn primary" type="button" onclick="startQuiz()">
+        ابدأ
+      </button>  
+      <!-- Starts the quiz -->
+
+      <button class="section-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home screen -->
+
+    </div>
+
+  </div>
+
+  <div id="quiz-fireworks-popup" class="hidden">  
+  <!-- Hidden celebration popup -->
+
+    <div class="popup-content">🎉 مبروك يا شاطر فاهم الدرس 🎉</div>  
+    <!-- Message shown when child finishes quiz successfully -->
+
+  </div>
+
+</div>

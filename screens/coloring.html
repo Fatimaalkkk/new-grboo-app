@@ -1,0 +1,108 @@
+<div class="section-page">  
+<!-- Main container for the coloring page -->
+
+  <div class="section-top">  
+  <!-- Top section that holds the main image -->
+
+    <img src="assets/quizpic.png" class="section-img" alt="التلوين">  
+    <!-- Shows the coloring page image from assets folder -->
+
+  </div>
+
+  <div class="section-card">  
+  <!-- Main white card that contains all coloring content -->
+
+    <h2 class="section-title">التلوين</h2>  
+    <!-- Title of the page (Coloring) -->
+
+    <div class="section-grid">  
+    <!-- Grid layout to show coloring choices -->
+
+      <div class="section-item" style="cursor:pointer;" onclick="loadColoringCanvas('assets/color.png')">
+      <!-- First coloring image box (clickable) -->
+
+        <img src="assets/color.png" alt="color1">  
+        <!-- Shows first coloring picture -->
+
+        <p style="font-weight:900;">اختر</p>  
+        <!-- Text under image (Choose) -->
+
+      </div>
+
+      <div class="section-item" style="cursor:pointer;" onclick="loadColoringCanvas('assets/color3.png')">
+      <!-- Second coloring image (clickable) -->
+
+        <img src="assets/color3.png" alt="color2">  
+        <!-- Shows second coloring picture -->
+
+        <p style="font-weight:900;">اختر</p>  
+        <!-- Choose text -->
+
+      </div>
+
+      <div class="section-item" style="cursor:pointer;" onclick="loadColoringCanvas('assets/color4.png')">
+      <!-- Third coloring image -->
+
+        <img src="assets/color4.png" alt="color3">  
+        <!-- Shows third coloring picture -->
+
+        <p style="font-weight:900;">اختر</p>  
+        <!-- Choose text -->
+
+      </div>
+
+      <div class="section-item" style="cursor:pointer;" onclick="loadColoringCanvas('assets/color5.png')">
+      <!-- Fourth coloring image -->
+
+        <img src="assets/color5.png" alt="color4">  
+        <!-- Shows fourth coloring picture -->
+
+        <p style="font-weight:900;">اختر</p>  
+        <!-- Choose text -->
+
+      </div>
+
+    </div>
+
+    <div class="section-card" style="margin-top:16px;">  
+    <!-- Second card that contains the drawing area -->
+
+      <canvas id="drawingCanvas" width="420" height="420" style="border-radius:18px;"></canvas>  
+      <!-- Drawing canvas where the child colors using mouse -->
+
+      <div style="margin-top:10px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+      <!-- Controls area (color + buttons) -->
+
+        <label style="font-weight:900;">لون:</label>  
+        <!-- Label that says Color -->
+
+        <input type="color" id="colorPicker" value="#ff0000">  
+        <!-- Color picker (default is red) -->
+
+        <button class="section-btn" type="button" onclick="clearCanvas()">
+          مسح
+        </button>  
+        <!-- Clears the drawing -->
+
+        <button class="section-btn" type="button" onclick="saveCanvas()">
+          حفظ
+        </button>  
+        <!-- Saves the drawing -->
+
+      </div>
+
+    </div>
+
+    <div class="section-actions" style="margin-top:16px;">  
+    <!-- Bottom section for action buttons -->
+
+      <button class="section-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home screen -->
+
+    </div>
+
+  </div>
+
+</div>

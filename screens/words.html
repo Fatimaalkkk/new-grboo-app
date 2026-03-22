@@ -1,0 +1,105 @@
+<div class="section-page">  
+<!-- Main container for the words page -->
+
+  <div class="section-top">  
+  <!-- Top section that shows the main image -->
+
+    <img src="assets/wordspic.png" class="section-img" alt="الكلمات">  
+    <!-- Shows words image from assets folder -->
+
+  </div>
+
+  <div class="section-stats">  
+  <!-- Section that shows score results -->
+
+    <div class="section-pill">  
+      ✅ صحيحة: <span id="words-correct">0</span>
+    </div>  
+    <!-- Shows number of correct answers (starts at 0) -->
+
+    <div class="section-pill">  
+      ❌ خطأ: <span id="words-wrong">0</span>
+    </div>  
+    <!-- Shows number of wrong answers (starts at 0) -->
+
+    <div class="section-pill">  
+      📊 الفهم: <span id="words-percentage">0%</span>
+    </div>  
+    <!-- Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <div class="section-card">  
+  <!-- Main white card that contains words content -->
+
+    <h2 class="section-title">الكلمات</h2>  
+    <!-- Page title (Words) -->
+
+    <div class="section-grid">  
+    <!-- Grid layout to organize word practice items -->
+
+      <div class="section-item">  
+      <!-- First word practice item -->
+
+        <video width="280" controls>  
+        <!-- Video player with play/pause controls -->
+
+          <source src="assets/video1.MP4" type="video/mp4">  
+          <!-- First word video from assets folder -->
+
+          متصفحك لا يدعم تشغيل الفيديو  
+          <!-- Message if browser cannot play video -->
+
+        </video>
+
+        <button class="section-action-btn primary" type="button" onclick="startWordPractice('مرحبا')">
+          يلا دورك
+        </button>  
+        <!-- Starts voice practice for the word "مرحبا" -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Second word practice item -->
+
+        <video width="280" controls>  
+        <!-- Second video player -->
+
+          <source src="assets/video2.MP4" type="video/mp4">  
+          <!-- Second word video -->
+
+          متصفحك لا يدعم تشغيل الفيديو  
+          <!-- Fallback message -->
+
+        </video>
+
+        <button class="section-action-btn primary" type="button" onclick="startWordPractice('يزاك الله خير')">
+          يلا دورك
+        </button>  
+        <!-- Starts voice practice for the phrase "يزاك الله خير" -->
+
+      </div>
+
+    </div>
+
+    <div class="section-actions">  
+    <!-- Bottom buttons section -->
+
+      <button class="section-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home page -->
+
+    </div>
+
+  </div>
+
+  <div id="words-fireworks-popup" class="hidden">  
+  <!-- Hidden celebration popup -->
+
+    <div class="popup-content">🎉 مافيك حيله، كفو شكلك فاهم 🎉</div>  
+    <!-- Message shown when child answers correctly -->
+
+  </div>
+
+</div>

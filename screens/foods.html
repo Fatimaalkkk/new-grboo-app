@@ -1,0 +1,152 @@
+<div class="foods-page">  
+<!-- Main container for the foods page -->
+
+  <!-- Top Image -->
+  <div class="foods-top">  
+  <!-- Section that holds the top image -->
+
+    <img src="assets/foodpic.png" class="foods-img" alt="الأكلات">  
+    <!-- Shows foods image from assets folder -->
+
+  </div>
+
+  <!-- Stats row -->
+  <div class="foods-stats">  
+  <!-- Section that shows quiz results -->
+
+    <div class="foods-pill">  
+      ✅ صحيحة: <span id="foods-correct">0</span>
+    </div>  
+    <!-- Shows number of correct answers (starts at 0) -->
+
+    <div class="foods-pill">  
+      ❌ خطأ: <span id="foods-wrong">0</span>
+    </div>  
+    <!-- Shows number of wrong answers (starts at 0) -->
+
+    <div class="foods-pill">  
+      📊 الفهم: <span id="foods-percentage">0%</span>
+    </div>  
+    <!-- Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <!-- Main Card -->
+  <div class="foods-card">  
+  <!-- Main white card that contains all foods -->
+
+    <h2 class="foods-title">الأكلات</h2>  
+    <!-- Page title -->
+
+    <div class="foods-grid">  
+    <!-- Grid layout to organize food items -->
+
+      <div class="foods-item">  
+      <!-- First food item -->
+
+        <img src="assets/gemat.png" alt="لقيمات" width="160">  
+        <!-- Shows Luqaimat image -->
+
+        <button class="foods-btn" type="button" onclick="speak('هذه لقيمات')">
+          🔊 اسم الأكلة
+        </button>  
+        <!-- When clicked, it says the food name -->
+
+        <button class="foods-btn" type="button" onclick="speak('اللقيمات من الحلويات المشهورة في الإمارات وتؤكل بالعسل أو الدبس')">
+          ⭐ أعرف عنها
+        </button>  
+        <!-- When clicked, it says information about Luqaimat -->
+
+      </div>
+
+      <div class="foods-item">  
+      <!-- Second food item -->
+
+        <img src="assets/blalet.png" alt="بلاليط" width="160">  
+        <!-- Shows Balaleet image -->
+
+        <button class="foods-btn" type="button" onclick="speak('هذه بلاليط')">
+          🔊 اسم الأكلة
+        </button>  
+        <!-- Says Balaleet name -->
+
+        <button class="foods-btn" type="button" onclick="speak('البلاليط وجبة إماراتية من الشعرية الحلوة تقدم غالباً مع البيض')">
+          ⭐ أعرف عنها
+        </button>  
+        <!-- Says information about Balaleet -->
+
+      </div>
+
+      <div class="foods-item">  
+      <!-- Third food item -->
+
+        <img src="assets/hress.png" alt="هريس" width="160">  
+        <!-- Shows Harees image -->
+
+        <button class="foods-btn" type="button" onclick="speak('هذا هريس')">
+          🔊 اسم الأكلة
+        </button>  
+        <!-- Says Harees name -->
+
+        <button class="foods-btn" type="button" onclick="speak('الهريس من أشهر الأكلات الشعبية ويُطبخ من القمح واللحم أو الدجاج')">
+          ⭐ أعرف عنها
+        </button>  
+        <!-- Says information about Harees -->
+
+      </div>
+
+      <div class="foods-item">  
+      <!-- Fourth food item -->
+
+        <img src="assets/chbaba.png" alt="جباب" width="160">  
+        <!-- Shows Jabab image -->
+
+        <button class="foods-btn" type="button" onclick="speak('هذه جباب')">
+          🔊 اسم الأكلة
+        </button>  
+        <!-- Says Jabab name -->
+
+        <button class="foods-btn" type="button" onclick="speak('الجباب خبز إماراتي رقيق يؤكل غالباً مع الجبن أو العسل')">
+          ⭐ أعرف عنها
+        </button>  
+        <!-- Says information about Jabab -->
+
+      </div>
+
+    </div>
+
+    <!-- Actions -->
+    <div class="foods-actions">  
+    <!-- Section for main action buttons -->
+
+      <button class="foods-action-btn primary" type="button" onclick="startFoodsVoiceGame()">
+        يلا دورك
+      </button>  
+      <!-- Starts voice game for foods -->
+
+      <button class="foods-action-btn primary" type="button" onclick="startFoodsQuiz()">
+        ابدأ
+      </button>  
+      <!-- Starts foods quiz -->
+
+      <button class="foods-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home screen -->
+
+    </div>
+
+    <div id="foods-game-area" style="margin-top:16px;"></div>  
+    <!-- Empty area where quiz or game will appear -->
+
+  </div>
+
+  <div id="foods-fireworks-popup" class="hidden">  
+  <!-- Hidden celebration popup -->
+
+    <div class="popup-content">🎉 مافيك حيله، كفو شكلك فاهم 🎉</div>  
+    <!-- Message shown when child does well -->
+
+  </div>
+
+</div>

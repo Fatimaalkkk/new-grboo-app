@@ -1,0 +1,210 @@
+<div class="section-page">  
+<!-- Main container for the Emirates page -->
+
+  <div class="section-top">  
+  <!-- Top section that shows the main image -->
+
+    <img src="assets/uaepic.png" class="section-img" alt="الإمارات">  
+    <!-- Shows UAE image from assets folder -->
+
+  </div>
+
+  <div class="section-stats">  
+  <!-- Section that shows quiz results -->
+
+    <div class="section-pill">  
+      ✅ صحيحة: <span id="emirates-correct">0</span>
+    </div>  
+    <!-- Shows number of correct answers (starts at 0) -->
+
+    <div class="section-pill">  
+      ❌ خطأ: <span id="emirates-wrong">0</span>
+    </div>  
+    <!-- Shows number of wrong answers (starts at 0) -->
+
+    <div class="section-pill">  
+      📊 الفهم: <span id="emirates-percentage">0%</span>
+    </div>  
+    <!-- Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <div class="section-card">  
+  <!-- Main white card that holds all emirates -->
+
+    <h2 class="section-title">الإمارات</h2>  
+    <!-- Title of the page -->
+
+    <div class="section-grid">  
+    <!-- Grid layout to organize emirates -->
+
+      <div class="section-item">  
+      <!-- First emirate box -->
+
+        <img src="assets/sheik_mbz.png" alt="أبوظبي">  
+        <!-- Shows Abu Dhabi image -->
+
+        <p style="font-weight:900;">أبوظبي</p>  
+        <!-- Shows emirate name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('أبوظبي')">
+          🔊 الاسم
+        </button>  
+        <!-- Says the emirate name out loud -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('أبوظبي')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows information about Abu Dhabi -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Dubai box -->
+
+        <img src="assets/sheik_mbr.png" alt="دبي">  
+        <!-- Shows Dubai image -->
+
+        <p style="font-weight:900;">دبي</p>  
+        <!-- Dubai name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('دبي')">
+          🔊 الاسم
+        </button>  
+        <!-- Says Dubai name -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('دبي')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows Dubai information -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Sharjah box -->
+
+        <img src="assets/sheik_sultan.png" alt="الشارقة">  
+        <!-- Shows Sharjah image -->
+
+        <p style="font-weight:900;">الشارقة</p>  
+        <!-- Sharjah name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('الشارقة')">
+          🔊 الاسم
+        </button>  
+        <!-- Says Sharjah name -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('الشارقة')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows Sharjah information -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Ajman box -->
+
+        <img src="assets/sheik_humaid.png" alt="عجمان">  
+        <!-- Shows Ajman image -->
+
+        <p style="font-weight:900;">عجمان</p>  
+        <!-- Ajman name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('عجمان')">
+          🔊 الاسم
+        </button>  
+        <!-- Says Ajman name -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('عجمان')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows Ajman information -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Umm Al Quwain box -->
+
+        <img src="assets/sheik_saud_uaq.png" alt="أم القيوين">  
+        <!-- Shows Umm Al Quwain image -->
+
+        <p style="font-weight:900;">أم القيوين</p>  
+        <!-- Umm Al Quwain name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('أم القيوين')">
+          🔊 الاسم
+        </button>  
+        <!-- Says Umm Al Quwain name -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('أم القيوين')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows information -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Ras Al Khaimah box -->
+
+        <img src="assets/sheik_saud_rak.png" alt="رأس الخيمة">  
+        <!-- Shows Ras Al Khaimah image -->
+
+        <p style="font-weight:900;">رأس الخيمة</p>  
+        <!-- Ras Al Khaimah name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('رأس الخيمة')">
+          🔊 الاسم
+        </button>  
+        <!-- Says name out loud -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('رأس الخيمة')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows information -->
+
+      </div>
+
+      <div class="section-item">  
+      <!-- Fujairah box -->
+
+        <img src="assets/sheik_hamad.png" alt="الفجيرة">  
+        <!-- Shows Fujairah image -->
+
+        <p style="font-weight:900;">الفجيرة</p>  
+        <!-- Fujairah name -->
+
+        <button class="section-btn" type="button" onclick="sayEmirate('الفجيرة')">
+          🔊 الاسم
+        </button>  
+        <!-- Says Fujairah name -->
+
+        <button class="section-btn" type="button" onclick="infoEmirate('الفجيرة')">
+          ⭐ معلومة
+        </button>  
+        <!-- Shows Fujairah information -->
+
+      </div>
+
+    </div>
+
+    <div class="section-actions">  
+    <!-- Bottom buttons section -->
+
+      <button class="section-action-btn primary" type="button" onclick="startEmiratesQuiz()">
+        ابدأ
+      </button>  
+      <!-- Starts the Emirates quiz -->
+
+      <button class="section-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home screen -->
+
+    </div>
+
+    <div id="emirates-game-area" style="margin-top:16px;"></div>  
+    <!-- Empty area where quiz questions will appear -->
+
+  </div>
+
+</div>

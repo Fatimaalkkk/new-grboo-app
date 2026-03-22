@@ -1,0 +1,151 @@
+<div class="plants-page">  
+<!-- Main container for the plants page -->
+
+  <!-- Top Image -->
+  <div class="plants-top">  
+  <!-- Section that holds the top image -->
+
+    <img src="assets/plantspic.png" class="plants-img" alt="النباتات">  
+    <!-- Shows plants image from assets folder -->
+
+  </div>
+
+  <!-- Stats row -->
+  <div class="plants-stats">  
+  <!-- Section that shows quiz results -->
+
+    <div class="plants-pill">  
+      ✅ صحيحة: <span id="plants-correct">0</span>
+    </div>  
+    <!-- Shows number of correct answers (starts at 0) -->
+
+    <div class="plants-pill">  
+      ❌ خطأ: <span id="plants-wrong">0</span>
+    </div>  
+    <!-- Shows number of wrong answers (starts at 0) -->
+
+    <div class="plants-pill">  
+      📊 الفهم: <span id="plants-percentage">0%</span>
+    </div>  
+    <!-- Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <!-- Main Card -->
+  <div class="plants-card">  
+  <!-- Main white card that contains plant items -->
+
+    <h2 class="plants-title">النباتات</h2>  
+    <!-- Page title (Plants) -->
+
+    <div class="plants-grid">  
+    <!-- Grid layout to organize plant items -->
+
+      <div class="plants-item">  
+      <!-- First plant item -->
+
+        <img src="assets/algaf_tree.png" alt="الغاف" width="160">  
+        <!-- Shows Ghaf tree image -->
+
+        <button class="plants-btn" type="button" onclick="speak('هذا الغاف')">
+          🔊 اسم النبات
+        </button>  
+        <!-- Says plant name out loud -->
+
+        <button class="plants-btn" type="button" onclick="speak('شجرة الغاف تعتبر رمز وطني لدولة الإمارات وتعيش في الصحراء')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- Says information about Ghaf tree -->
+
+      </div>
+
+      <div class="plants-item">  
+      <!-- Second plant item -->
+
+        <img src="assets/alnkl_tree.png" alt="النخيل" width="160">  
+        <!-- Shows Palm tree image -->
+
+        <button class="plants-btn" type="button" onclick="speak('هذا النخيل')">
+          🔊 اسم النبات
+        </button>  
+        <!-- Says Palm tree name -->
+
+        <button class="plants-btn" type="button" onclick="speak('شجرة النخيل تعطي التمر وهي من أشهر الأشجار في الإمارات')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- Says information about Palm tree -->
+
+      </div>
+
+      <div class="plants-item">  
+      <!-- Third plant item -->
+
+        <img src="assets/alsdr_tree.png" alt="السدر" width="160">  
+        <!-- Shows Sidr tree image -->
+
+        <button class="plants-btn" type="button" onclick="speak('هذا السدر')">
+          🔊 اسم النبات
+        </button>  
+        <!-- Says Sidr name -->
+
+        <button class="plants-btn" type="button" onclick="speak('شجرة السدر تستخدم أوراقها في الطب الشعبي ولها ثمار تسمى النبق')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- Says information about Sidr -->
+
+      </div>
+
+      <div class="plants-item">  
+      <!-- Fourth plant item -->
+
+        <img src="assets/alhrmal_tree.png" alt="الحرمَل" width="160">  
+        <!-- Shows Harmal plant image -->
+
+        <button class="plants-btn" type="button" onclick="speak('هذا الحرمَل')">
+          🔊 اسم النبات
+        </button>  
+        <!-- Says Harmal name -->
+
+        <button class="plants-btn" type="button" onclick="speak('نبات الحرمَل يعيش في الصحراء ويستخدم في بعض العلاجات التقليدية')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- Says information about Harmal -->
+
+      </div>
+
+    </div>
+
+    <!-- Actions -->
+    <div class="plants-actions">  
+    <!-- Section for main action buttons -->
+
+      <button class="plants-action-btn primary" type="button" onclick="startPlantsVoiceGame()">
+        يلا دورك
+      </button>  
+      <!-- Starts voice game for plants -->
+
+      <button class="plants-action-btn primary" type="button" onclick="startPlantsQuiz()">
+        ابدأ
+      </button>  
+      <!-- Starts plants quiz -->
+
+      <button class="plants-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- Goes back to home screen -->
+
+    </div>
+
+    <div id="plants-game-area" style="margin-top:16px;"></div>  
+    <!-- Empty area where quiz/game content will appear -->
+
+  </div>
+</div>
+
+<div id="plants-fireworks-popup" class="hidden">  
+<!-- Hidden celebration popup -->
+
+  <div class="popup-content">🎉 مافيك حيله، كفو شكلك فاهم 🎉</div>  
+  <!-- Message shown when child does well -->
+
+</div>

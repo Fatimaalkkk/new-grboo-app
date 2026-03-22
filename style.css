@@ -1,0 +1,1377 @@
+/* ===============================
+   Grboo Kids Theme (Full)
+   =============================== */
+/* # Main theme styles for the whole Grboo app */
+
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+/* # Remove default spacing and make sizing easier */
+
+html, body {
+  height: 100%;
+  /* # Make page full height */
+
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  /* # Use kid-friendly fonts */
+
+  background: #f6fbff;
+  /* # Light background color */
+}
+
+/* App container */
+#app { min-height: 100vh; }
+/* # App container always fills the screen height */
+
+
+/* ---------- Shared Kids Page Layout ---------- */
+.kids-page{
+  min-height:100vh;
+  /* # Page fills full screen */
+
+  padding: 22px 16px 36px;
+  /* # Space around content */
+
+  background: linear-gradient(180deg, #cfefff 0%, #fff7d6 55%, #ffd9b3 100%);
+  /* # Soft colorful background gradient for kids */
+}
+
+.kids-title{
+  text-align:center;
+  /* # Center the title */
+
+  font-size: 34px;
+  /* # Big title size */
+
+  font-weight: 900;
+  /* # Very bold title */
+
+  color: #134e6f;
+  /* # Dark blue text */
+
+  text-shadow: 0 3px 0 rgba(255,255,255,0.75);
+  /* # Soft shadow to make text clearer */
+
+  margin-top: 6px;
+  /* # Small space above */
+}
+
+.kids-sub{
+  text-align:center;
+  /* # Center the subtitle */
+
+  margin-top: 10px;
+  /* # Space above subtitle */
+
+  font-size: 18px;
+  /* # Medium text size */
+
+  font-weight: 700;
+  /* # Bold */
+
+  color: #2b2b2b;
+  /* # Dark gray text */
+}
+
+
+/* ---------- Buttons ---------- */
+.kids-btn{
+  display: inline-block;
+  /* # Makes button behave like a block but inline */
+
+  margin: 10px auto;
+  /* # Center button with spacing */
+
+  padding: 14px 22px;
+  /* # Inside spacing */
+
+  font-size: 20px;
+  /* # Big readable text */
+
+  font-weight: 900;
+  /* # Strong bold text */
+
+  border: none;
+  /* # Remove border */
+
+  border-radius: 18px;
+  /* # Rounded corners */
+
+  cursor: pointer;
+  /* # Show hand cursor */
+
+  background: linear-gradient(135deg, #87ceeb, #ffb347);
+  /* # Nice gradient colors */
+
+  color: #0b2b3a;
+  /* # Dark text */
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.14);
+  /* # Shadow to look like a real button */
+
+  transition: transform 0.15s ease, filter 0.2s ease;
+  /* # Smooth hover animation */
+}
+
+.kids-btn:hover{
+  transform: scale(1.03);
+  /* # Slight zoom on hover */
+
+  filter: brightness(1.03);
+  /* # Slightly brighter on hover */
+}
+
+.kids-small-btn{
+  width: 90%;
+  /* # Small button takes 90% of card width */
+
+  display:block;
+  /* # Button becomes full line */
+
+  margin: 8px auto;
+  /* # Center with spacing */
+
+  padding: 10px 12px;
+  /* # Inside spacing */
+
+  font-size: 16px;
+  /* # Smaller text */
+
+  font-weight: 900;
+  /* # Bold */
+
+  border: none;
+  border-radius: 14px;
+  cursor:pointer;
+
+  background: #87ceeb;
+  /* # Light blue background */
+
+  color: #083447;
+  /* # Dark text */
+
+  box-shadow: 0 6px 12px rgba(0,0,0,0.10);
+  /* # Soft shadow */
+
+  transition: transform 0.15s ease, background 0.2s ease;
+  /* # Smooth hover animation */
+}
+
+.kids-small-btn:hover{
+  background: #ffb347;
+  /* # Change color on hover */
+
+  transform: scale(1.02);
+  /* # Small zoom */
+}
+
+.yellow-btn{
+  background: linear-gradient(135deg, #ffe28a, #ffb347);
+  /* # Special yellow button style */
+}
+
+.back-btn{
+  display:block;
+  /* # Make it full line */
+
+  width: min(300px, 92vw);
+  /* # Responsive width */
+}
+
+
+/* ---------- Scoreboard (Kids Style) ---------- */
+.kids-scoreboard{
+  width: min(560px, 92vw);
+  /* # Responsive scoreboard width */
+
+  margin: 14px auto 18px;
+  /* # Center it and add spacing */
+
+  padding: 12px 14px;
+  /* # Inside spacing */
+
+  border-radius: 18px;
+  /* # Rounded corners */
+
+  background: rgba(255,255,255,0.92);
+  /* # White box with a little transparency */
+
+  border: 3px solid rgba(255, 183, 71, 0.55);
+  /* # Orange border */
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+  /* # Shadow */
+
+  text-align: center;
+  /* # Center text */
+
+  font-size: 18px;
+  font-weight: 900;
+  color: #143d52;
+}
+
+
+/* ---------- Home Menu ---------- */
+.home{
+  text-align:center;
+  /* # Center home content */
+}
+
+.menu-grid{
+  display:grid;
+  /* # Use grid layout */
+
+  grid-template-columns: repeat(2, 1fr);
+  /* # Two columns */
+
+  gap: 16px;
+  /* # Space between cards */
+
+  margin: 18px auto 0;
+  max-width: 650px;
+  /* # Limit width for nice look */
+}
+
+.big-btn{
+  font-size: 20px;
+  font-weight: 900;
+  padding: 18px 14px;
+  width: 100%;
+  min-height: 92px;
+  border: none;
+  border-radius: 18px;
+  cursor:pointer;
+
+  background: linear-gradient(135deg, #87ceeb, #bfe9ff);
+  /* # Blue gradient */
+
+  color: #0b2b3a;
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+
+  transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.big-btn:hover{
+  transform: scale(1.03);
+  filter: brightness(1.02);
+}
+
+
+/* ---------- Cards Grids ---------- */
+.animal-grid, .plants-grid, .foods-grid, .heritage-grid, .videos-grid, .coloring-grid{
+  display:grid;
+  /* # Use grid layout */
+
+  grid-template-columns: repeat(2, 1fr);
+  /* # Two columns */
+
+  gap: 16px;
+  margin: 18px auto;
+  max-width: 780px;
+}
+
+.kids-card, .animal-card, .plant-card, .food-card, .heritage-card, .video-card{
+  background: rgba(255,255,255,0.92);
+  /* # White card background */
+
+  border-radius: 22px;
+  /* # Rounded corners */
+
+  padding: 14px 12px;
+  text-align:center;
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+  /* # Shadow */
+
+  border: 3px solid rgba(135,206,235,0.55);
+  /* # Light blue border */
+}
+
+.animal-card img,
+.plant-card img,
+.food-card img,
+.heritage-card img{
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  /* # Keep image inside box without stretching */
+
+  margin: 8px auto 4px;
+
+  filter: drop-shadow(0 10px 12px rgba(0,0,0,0.12));
+  /* # Soft shadow under images */
+}
+
+
+/* Videos */
+.video-card video{
+  width: 100%;
+  max-width: 340px;
+  border-radius: 16px;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.14);
+  /* # Make video look like a card */
+}
+
+
+/* Coloring thumbnails */
+.coloring-grid img{
+  width: 100%;
+  max-width: 160px;
+  border-radius: 16px;
+  cursor:pointer;
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+
+  transition: transform 0.15s ease;
+  margin: 0 auto;
+  display:block;
+}
+
+.coloring-grid img:hover{
+  transform: scale(1.03);
+  /* # Zoom image slightly on hover */
+}
+
+
+/* Canvas area */
+#canvas-area{
+  width: min(560px, 95vw);
+  margin: 18px auto;
+  padding: 14px 12px;
+  border-radius: 22px;
+
+  background: rgba(255,255,255,0.92);
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+
+  border: 3px solid rgba(255,183,71,0.55);
+  /* # Nice orange border */
+}
+
+#drawingCanvas{
+  border-radius: 18px;
+  border: 3px solid rgba(135,206,235,0.55);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+  /* # Make canvas look like a card */
+}
+
+
+/* ---------- Quiz buttons inside quiz area ---------- */
+#quiz-question-area button,
+#leveltest-question-area button{
+  width: min(360px, 92vw);
+  margin: 8px auto;
+  display:block;
+
+  padding: 12px 14px;
+
+  font-size: 18px;
+  font-weight: 900;
+
+  border:none;
+  border-radius: 16px;
+
+  cursor:pointer;
+
+  background: #87ceeb;
+  color: #083447;
+
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+#quiz-question-area button:hover,
+#leveltest-question-area button:hover{
+  background: #ffb347;
+  transform: scale(1.02);
+}
+
+
+/* ---------- Fireworks popup ---------- */
+#fireworks-popup,
+#plants-fireworks-popup,
+#words-fireworks-popup,
+#foods-fireworks-popup,
+#quiz-fireworks-popup,
+#emirates-fireworks-popup{
+  position: fixed;
+  inset: 0;
+  /* # Cover full screen */
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  /* # Center popup content */
+
+  background: rgba(0,0,0,0.55);
+  /* # Dark transparent background */
+
+  color: white;
+
+  z-index: 9999;
+  /* # Always on top */
+
+  font-size: 2rem;
+  font-weight: 900;
+  text-align:center;
+  padding: 16px;
+}
+
+.hidden{ display:none !important; }
+/* # Hide any element with class "hidden" */
+
+.popup-content{
+  background: linear-gradient(135deg, #ffb347, #ff7aa2);
+  /* # Colorful popup background */
+
+  padding: 20px 22px;
+  border-radius: 20px;
+
+  box-shadow: 0 12px 22px rgba(0,0,0,0.18);
+}
+
+
+/* ---------- Responsive ---------- */
+@media (max-width: 650px){
+  .menu-grid,
+  .animal-grid, .plants-grid, .foods-grid, .heritage-grid, .videos-grid, .coloring-grid{
+    grid-template-columns: 1fr;
+    /* # On small screens, make it 1 column */
+  }
+
+  .kids-title{ font-size: 30px; }
+  /* # Smaller title on phones */
+
+  .big-btn{ min-height: 86px; }
+  /* # Smaller buttons on phones */
+}
+
+
+
+/* ===== Simple Splash Screen ===== */
+
+.splash-simple{
+  min-height: 100vh;
+  /* # Full height splash */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* # Center everything */
+
+  background: #EADCC8;
+  /* # Soft sand color background */
+}
+
+.splash-center{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  /* # Stack items and add spacing */
+}
+
+.splash-logo-float{
+  width: 15rem;
+  height: 15rem;
+  object-fit: contain;
+  /* # Keep logo ratio */
+
+  animation: floatUpDown 2s ease-in-out infinite;
+  /* # Make logo move up/down */
+}
+
+@keyframes floatUpDown{
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+  /* # Animation steps for floating effect */
+}
+
+.splash-start-btn{
+  width: 260px;
+  padding: 16px;
+
+  border-radius: 18px;
+  border: none;
+
+  font-size: 22px;
+  font-weight: 900;
+
+  cursor: pointer;
+
+  background: white;
+  color: #134e6f;
+
+  box-shadow: 0 12px 22px rgba(0,0,0,0.15);
+
+  transition: transform 0.50s ease;
+  /* # Smooth hover zoom */
+}
+
+.splash-start-btn:hover{
+  transform: scale(1.05);
+  /* # Zoom on hover */
+}
+ 
+
+.animals-action-btn.primary{
+  border: 3px solid rgba(135,206,235,0.8);
+  /* # Add a strong blue border for the main (primary) button */
+}
+
+@media (max-width: 650px){
+  .animals-grid{ grid-template-columns: 1fr; }
+  /* # On small screens (phones), make animals grid 1 column */
+}
+
+
+/* ===== new Plants Screen (same style as Level Test / Animals) ===== */
+/* # Styles for the Plants page */
+
+.plants-page{
+  background: #E8DCC8; /* # Soft sand background */
+  min-height: 100vh;   /* # Full screen height */
+  padding: 26px 16px 36px; /* # Space around content */
+}
+
+.plants-top{
+  display:flex;             /* # Use flex layout */
+  justify-content:center;   /* # Center the top image */
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.plants-img{
+  width: 190px;             /* # Image width */
+  height: 190px;            /* # Image height */
+  object-fit: contain;      /* # Keep image ratio */
+}
+
+.plants-stats{
+  max-width: 980px;         /* # Limit width */
+  margin: 0 auto 18px;      /* # Center and add bottom space */
+  display:flex;             /* # Put pills in a row */
+  gap: 18px;                /* # Space between pills */
+  justify-content:center;   /* # Center row */
+  flex-wrap: wrap;          /* # Wrap on small screens */
+}
+
+.plants-pill{
+  width: min(420px, 92vw);  /* # Responsive pill size */
+  background: rgba(255,255,255,0.92); /* # White transparent box */
+  border-radius: 18px;      /* # Rounded corners */
+  padding: 14px 16px;       /* # Inside spacing */
+  text-align:center;        /* # Center text */
+  font-weight: 900;         /* # Bold text */
+  font-size: 20px;          /* # Big readable text */
+  border: 2px solid rgba(0,0,0,0.08); /* # Light border */
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10); /* # Soft shadow */
+  color:#134e6f;            /* # Dark blue text */
+}
+
+.plants-card{
+  width: min(980px, 92vw);  /* # Responsive card width */
+  margin: 0 auto;           /* # Center card */
+  background: rgba(255,255,255,0.92); /* # White transparent */
+  border-radius: 22px;      /* # Rounded corners */
+  padding: 24px 18px;       /* # Inside spacing */
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12); /* # Shadow */
+  border: 3px solid rgba(135,206,235,0.55); /* # Blue border */
+  text-align:center;        /* # Center content */
+}
+
+.plants-title{
+  font-size: 28px;          /* # Title size */
+  font-weight: 900;         /* # Title bold */
+  color: #134e6f;           /* # Dark blue */
+  margin-bottom: 16px;      /* # Space under title */
+}
+
+.plants-grid{
+  display:grid;                             /* # Use grid layout */
+  grid-template-columns: repeat(2, 1fr);    /* # Two columns */
+  gap: 16px;                                /* # Space between items */
+  margin: 12px auto 18px;                   /* # Spacing around grid */
+}
+
+.plants-item{
+  background: rgba(255,255,255,0.92);       /* # White card */
+  border-radius: 22px;                      /* # Rounded */
+  padding: 14px 12px;                       /* # Inside spacing */
+  text-align:center;                        /* # Center items */
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10); /* # Shadow */
+  border: 2px solid rgba(0,0,0,0.06);       /* # Light border */
+}
+
+.plants-item img{
+  width: 150px;           /* # Image size */
+  height: 150px;
+  object-fit: contain;    /* # Do not stretch image */
+  margin: 8px auto 10px;  /* # Space around image */
+}
+
+.plants-btn{
+  width: min(320px, 92%); /* # Responsive button width */
+  height: 52px;           /* # Button height */
+  margin: 8px auto;       /* # Center button */
+  display:block;
+  border: none;
+  border-radius: 18px;    /* # Rounded button */
+  font-size: 18px;        /* # Text size */
+  font-weight: 900;       /* # Bold text */
+  cursor:pointer;
+  background: #87ceeb;    /* # Light blue */
+  color: #083447;         /* # Dark text */
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease, background 0.2s ease;
+  /* # Smooth hover animation */
+}
+
+.plants-btn:hover{
+  background:#ffb347;     /* # Orange hover color */
+  transform: scale(1.01); /* # Small zoom */
+}
+
+.plants-actions{
+  width: 100%;
+  margin: 0 auto;
+  display:flex;           /* # Put buttons in row */
+  gap: 18px;
+  justify-content:center; /* # Center buttons */
+  flex-wrap: wrap;        /* # Wrap on small screens */
+}
+
+.plants-action-btn{
+  width: min(460px, 92vw);  /* # Responsive width */
+  height: 70px;             /* # Big button height */
+  border: none;
+  border-radius: 20px;
+  font-size: 26px;          /* # Big text */
+  font-weight: 900;
+  cursor:pointer;
+  background: rgba(255,255,255,0.92);
+  color: #134e6f;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+.plants-action-btn.primary{
+  border: 3px solid rgba(135,206,235,0.8);
+  /* # Strong border for main button */
+}
+
+@media (max-width: 650px){
+  .plants-grid{ grid-template-columns: 1fr; }
+  /* # On phones, make plants grid 1 column */
+}
+
+
+/* ===== new Foods Screen (same style as Level Test / Animals / Plants) ===== */
+/* # Styles for the Foods page */
+
+.foods-page{
+  background: #E8DCC8; /* # Soft sand background */
+  min-height: 100vh;   /* # Full height */
+  padding: 26px 16px 36px;
+}
+
+.foods-top{
+  display:flex;
+  justify-content:center;
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.foods-img{
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+}
+
+.foods-stats{
+  max-width: 980px;
+  margin: 0 auto 18px;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.foods-pill{
+  width: min(420px, 92vw);
+  background: rgba(255,255,255,0.92);
+  border-radius: 18px;
+  padding: 14px 16px;
+  text-align:center;
+  font-weight: 900;
+  font-size: 20px;
+  border: 2px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  color:#134e6f;
+}
+
+.foods-card{
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 24px 18px;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 3px solid rgba(135,206,235,0.55);
+  text-align:center;
+}
+
+.foods-title{
+  font-size: 28px;
+  font-weight: 900;
+  color: #134e6f;
+  margin-bottom: 16px;
+}
+
+.foods-grid{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 12px auto 18px;
+}
+
+.foods-item{
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 14px 12px;
+  text-align:center;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  border: 2px solid rgba(0,0,0,0.06);
+}
+
+.foods-item img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 8px auto 10px;
+}
+
+.foods-btn{
+  width: min(320px, 92%);
+  height: 52px;
+  margin: 8px auto;
+  display:block;
+  border: none;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 900;
+  cursor:pointer;
+  background: #87ceeb;
+  color: #083447;
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.foods-btn:hover{
+  background:#ffb347;
+  transform: scale(1.01);
+}
+
+.foods-actions{
+  width: 100%;
+  margin: 0 auto;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.foods-action-btn{
+  width: min(460px, 92vw);
+  height: 70px;
+  border: none;
+  border-radius: 20px;
+  font-size: 26px;
+  font-weight: 900;
+  cursor:pointer;
+  background: rgba(255,255,255,0.92);
+  color: #134e6f;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+.foods-action-btn.primary{
+  border: 3px solid rgba(135,206,235,0.8);
+  /* # Strong border for main foods button */
+}
+
+@media (max-width: 650px){
+  .foods-grid{ grid-template-columns: 1fr; }
+  /* # On phones, make foods grid 1 column */
+}
+
+
+/* ===== Shared Section Style (Words / Heritage / Emirates / Stories / Quiz / Coloring) ===== */
+/* # Shared styles used by many pages */
+
+.section-page{
+  background: #E8DCC8; /* # Soft sand background */
+  min-height: 100vh;   /* # Full height */
+  padding: 26px 16px 36px;
+}
+
+.section-top{
+  display:flex;
+  justify-content:center;
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.section-img{
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+}
+
+.section-stats{
+  max-width: 980px;
+  margin: 0 auto 18px;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.section-pill{
+  width: min(420px, 92vw);
+  background: rgba(255,255,255,0.92);
+  border-radius: 18px;
+  padding: 14px 16px;
+  text-align:center;
+  font-weight: 900;
+  font-size: 20px;
+  border: 2px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  color:#134e6f;
+}
+
+.section-card{
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 24px 18px;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 3px solid rgba(135,206,235,0.55);
+  text-align:center;
+}
+
+.section-title{
+  font-size: 28px;
+  font-weight: 900;
+  color: #134e6f;
+  margin-bottom: 16px;
+}
+
+.section-grid{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 12px auto 18px;
+}
+
+.section-item{
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 14px 12px;
+  text-align:center;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  border: 2px solid rgba(0,0,0,0.06);
+}
+
+.section-item img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 8px auto 10px;
+}
+
+.section-btn{
+  width: min(320px, 92%);
+  height: 52px;
+  margin: 8px auto;
+  display:block;
+  border: none;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 900;
+  cursor:pointer;
+  background: #87ceeb;
+  color: #083447;
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.section-btn:hover{
+  background:#ffb347;
+  transform: scale(1.01);
+}
+
+.section-actions{
+  width: 100%;
+  margin: 0 auto;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.section-action-btn{
+  width: min(460px, 92vw);
+  height: 70px;
+  border: none;
+  border-radius: 20px;
+  font-size: 26px;
+  font-weight: 900;
+  cursor:pointer;
+  background: rgba(255,255,255,0.92);
+  color: #134e6f;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+.section-action-btn.primary{
+  border: 3px solid rgba(135,206,235,0.8);
+  /* # Strong border for main action button */
+}
+
+@media (max-width: 650px){
+  .section-grid{ grid-template-columns: 1fr; }
+  /* # On phones, show 1 column */
+}
+
+
+/* ===============================
+   Shared Section Header (Splash Style)
+   =============================== */
+/* # This repeats .section-page style with extra center layout */
+
+.section-page{
+  min-height: 100vh;
+  background: #E8DCC8;
+  padding: 26px 16px 36px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 14px;
+  /* # Make section page centered with vertical layout */
+}
+
+.section-top{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top: 6px;
+  /* # Center the top image */
+}
+
+.section-img{
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+
+  animation: floatUpDown 2.2s ease-in-out infinite;
+  /* # Add floating animation */
+}
+
+@keyframes floatUpDown{
+  0%,100%{ transform: translateY(0); }
+  50%{ transform: translateY(-10px); }
+  /* # Move image up and down */
+}
+
+
+/* =========================
+   Home New Grid Style
+   ========================= */
+/* # Home screen grid menu styles */
+
+.home-page{
+  min-height: 100vh;
+  background: #E8DCC8;
+  padding: 40px 20px;
+  text-align: center;
+  /* # Full screen home with centered text */
+}
+
+.home-title{
+  font-size: 32px;
+  font-weight: 900;
+  color: #134e6f;
+  /* # Home title style */
+}
+
+.home-subtitle{
+  margin-bottom: 30px;
+  font-weight: 700;
+  /* # Small subtitle under title */
+}
+
+.home-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+
+  max-width: 900px;
+  margin: auto;
+  /* # Make menu cards in 2 columns */
+}
+
+.home-card{
+  background: rgba(255,255,255,0.95);
+  border-radius: 24px;
+  padding: 20px;
+
+  cursor: pointer;
+
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  transition: transform 0.2s ease;
+
+  border: 3px solid rgba(135,206,235,0.5);
+  /* # Card style and hover animation */
+}
+
+.home-card:hover{
+  transform: translateY(-6px);
+  /* # Lift card up on hover */
+}
+
+.home-card img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  /* # Icon image style */
+}
+
+.home-card span{
+  display: block;
+  font-size: 20px;
+  font-weight: 900;
+  color: #134e6f;
+  /* # Text under icon */
+}
+
+@media (max-width: 650px){
+  .home-grid{
+    grid-template-columns: 1fr;
+    /* # On phones, show 1 column */
+  }
+}
+
+
+/* ===== Name box (Splash) ===== */
+/* # Small form to type user name on splash screen */
+
+.name-box{
+  margin-top: 12px;
+  display:flex;
+  flex-direction:column;
+  gap: 8px;
+  align-items:center;
+  /* # Stack input items vertically */
+}
+
+.name-label{
+  font-weight: 900;
+  font-size: 18px;
+  color: #134e6f;
+  /* # Label style */
+}
+
+.name-input{
+  width: min(320px, 86vw);
+  padding: 12px 14px;
+
+  border-radius: 16px;
+  border: 2px solid rgba(0,0,0,0.1);
+
+  font-size: 18px;
+  font-weight: 800;
+
+  text-align: center;
+  outline: none;
+
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  /* # Input style: rounded + centered + shadow */
+}
+
+ 
+/* ===== Level Test Screen ===== */
+
+.leveltest-page{
+  background: #E8DCC8; /* Soft Sand Beige */
+  min-height: 100vh;
+  padding: 26px 16px 36px;
+}
+
+.leveltest-top{
+  display:flex;
+  justify-content:center;
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.leveltest-img{
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+}
+
+.leveltest-stats{
+  max-width: 980px;
+  margin: 0 auto 18px;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.leveltest-pill{
+  width: min(420px, 92vw);
+  background: rgba(255,255,255,0.92);
+  border-radius: 18px;
+  padding: 14px 16px;
+  text-align:center;
+  font-weight: 900;
+  font-size: 20px;
+  border: 2px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+}
+
+.leveltest-card{
+  width: min(980px, 92vw);
+  margin: 0 auto 18px;
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 24px 18px;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 3px solid rgba(135,206,235,0.55);
+  text-align:center;
+}
+
+.leveltest-question{
+  font-size: 26px;
+  font-weight: 900;
+  color: #134e6f;
+  margin-bottom: 16px;
+}
+
+.leveltest-listen-btn{
+  width: min(720px, 92vw);
+  margin: 0 auto 16px;
+  display:block;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 18px;
+  font-size: 20px;
+  font-weight: 900;
+  cursor:pointer;
+  background: #87ceeb;
+  color: #083447;
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+}
+
+.leveltest-options{
+  display:grid;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.leveltest-option-btn{
+  width: min(720px, 92vw);
+  height: 64px;
+  margin: 0 auto;
+  border: none;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: 900;
+  cursor:pointer;
+  background: #87ceeb;
+  color: #083447;
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.leveltest-option-btn:hover{
+  background: #ffb347;
+  transform: scale(1.01);
+}
+
+.leveltest-option-btn.selected{
+  background: #ffb347;
+  transform: scale(1.02);
+}
+
+.leveltest-msg{
+  margin-top: 14px;
+  font-size: 18px;
+  font-weight: 900;
+  color: #134e6f;
+  min-height: 26px;
+}
+
+.leveltest-actions{
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.leveltest-action-btn{
+  width: min(460px, 92vw);
+  height: 70px;
+  border: none;
+  border-radius: 20px;
+  font-size: 26px;
+  font-weight: 900;
+  cursor:pointer;
+  background: rgba(255,255,255,0.92);
+  color: #134e6f;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+.leveltest-action-btn.primary{
+  border: 3px solid rgba(135,206,235,0.8);
+}
+
+
+/* ===== Animals Screen ===== */
+
+.animals-page{
+  background: #E8DCC8; /* Soft Sand Beige */
+  min-height: 100vh;
+  padding: 26px 16px 36px;
+}
+
+.animals-top{
+  display:flex;
+  justify-content:center;
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.animals-img{
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+}
+
+.animals-stats{
+  max-width: 980px;
+  margin: 0 auto 18px;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.animals-pill{
+  width: min(420px, 92vw);
+  background: rgba(255,255,255,0.92);
+  border-radius: 18px;
+  padding: 14px 16px;
+  text-align:center;
+  font-weight: 900;
+  font-size: 20px;
+  border: 2px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  color:#134e6f;
+}
+
+.animals-card{
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 24px 18px;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 3px solid rgba(135,206,235,0.55);
+  text-align:center;
+}
+
+.animals-title{
+  font-size: 28px;
+  font-weight: 900;
+  color: #134e6f;
+  margin-bottom: 16px;
+}
+
+.animals-grid{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 12px auto 18px;
+}
+
+.animals-item{
+  background: rgba(255,255,255,0.92);
+  border-radius: 22px;
+  padding: 14px 12px;
+  text-align:center;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  border: 2px solid rgba(0,0,0,0.06);
+}
+
+.animals-item img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 8px auto 10px;
+}
+
+.animals-btn{
+  width: min(320px, 92%);
+  height: 52px;
+  margin: 8px auto;
+  display:block;
+  border: none;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 900;
+  cursor:pointer;
+  background: #87ceeb;
+  color: #083447;
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.animals-btn:hover{
+  background:#ffb347;
+  transform: scale(1.01);
+}
+
+.animals-actions{
+  width: 100%;
+  margin: 0 auto;
+  display:flex;
+  gap: 18px;
+  justify-content:center;
+  flex-wrap: wrap;
+}
+
+.animals-action-btn{
+  width: min(460px, 92vw);
+  height: 70px;
+  border: none;
+  border-radius: 20px;
+  font-size: 26px;
+  font-weight: 900;
+  cursor:pointer;
+  background: rgba(255,255,255,0.92);
+  color: #134e6f;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+  border: 2px solid rgba(0,0,0,0.08);
+}
+

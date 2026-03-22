@@ -1,0 +1,80 @@
+<div class="kids-page leveltest-page">  
+<!-- Main container for the level test page -->
+
+  <!-- Top image -->
+  <div class="leveltest-top">  
+  <!-- Section that shows the top image -->
+
+    <img src="assets/leveltestpic.png" alt="اختبار مستوى" class="leveltest-img" />  
+    <!-- Shows the level test image -->
+
+  </div>
+
+  <!-- Progress + Percentage row -->
+  <div class="leveltest-stats">  
+  <!-- Section that shows progress and score -->
+
+    <div class="leveltest-pill">  
+    <!-- First small box for percentage -->
+
+      <span id="leveltest-percentage">0</span> %  
+      <!-- Shows current percentage (starts at 0%) -->
+
+    </div>
+
+    <div class="leveltest-pill">  
+    <!-- Second small box for question number -->
+
+      <span>سؤال</span>  
+      <!-- Text that says "Question" -->
+
+      <span id="leveltest-progress">1/5</span>  
+      <!-- Shows current question number (1 out of 5) -->
+
+    </div>
+  </div>
+
+  <!-- Main Card -->
+  <div class="leveltest-card">  
+  <!-- Main white card that contains question and answers -->
+
+    <div id="leveltest-question-text" class="leveltest-question">
+      اضغط ابدأ
+    </div>  
+    <!-- Area where the question text will appear -->
+
+    <button class="leveltest-listen-btn" type="button" onclick="levelSpeakQuestion()">
+      🎤 اسمع السؤال
+    </button>  
+    <!-- When clicked, it reads the question out loud -->
+
+    <!-- OPTIONS WILL APPEAR HERE -->
+    <div id="leveltest-options" class="leveltest-options"></div>  
+    <!-- Empty area where answer choices will be added by JavaScript -->
+
+    <div id="leveltest-msg" class="leveltest-msg"></div>  
+    <!-- Area to show correct or wrong message -->
+
+  </div>
+
+  <!-- Actions -->
+  <div class="leveltest-actions">  
+  <!-- Bottom buttons section -->
+
+    <button id="leveltest-next-btn" class="leveltest-action-btn primary" type="button">
+      ابدأ
+    </button>  
+    <!-- Button to start test or go to next question -->
+
+    <button class="leveltest-action-btn" type="button" onclick="loadScreen('home')">
+      🏠 رجوع
+    </button>  
+    <!-- Goes back to home page -->
+
+  </div>
+
+  <!-- Result -->
+  <div id="leveltest-result" class="hidden"></div>  
+  <!-- Hidden area that will show final result after finishing test -->
+
+</div>

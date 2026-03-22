@@ -1,0 +1,144 @@
+<div class="animals-page">  <!-- # Main container for the animals page -->
+
+  <!-- # Top Image Section -->
+  <div class="animals-top">  <!-- # Holds the top image -->
+    <img src="assets/animalpic.png" class="animals-img" alt="الحيوانات">  
+    <!-- # Displays the animals picture from the assets folder -->
+  </div>
+
+  <!-- # Stats row showing results -->
+  <div class="animals-stats">  <!-- # Section that shows score results -->
+
+    <div class="animals-pill">  
+      ✅ صحيحة: <span id="correct">0</span>
+    </div>  
+    <!-- # Shows number of correct answers (starts at 0) -->
+
+    <div class="animals-pill">  
+      ❌ خطأ: <span id="wrong">0</span>
+    </div>  
+    <!-- # Shows number of wrong answers (starts at 0) -->
+
+    <div class="animals-pill">  
+      📊 الفهم: <span id="percentage">0%</span>
+    </div>  
+    <!-- # Shows understanding percentage (starts at 0%) -->
+
+  </div>
+
+  <!-- # Main white card container -->
+  <div class="animals-card">  <!-- # Main box containing the animals section -->
+
+    <h2 class="animals-title">الحيوانات</h2>  
+    <!-- # Title of the animals page -->
+
+    <div class="animals-grid">  
+    <!-- # Grid layout used to arrange animals -->
+
+      <div class="animals-item">  
+      <!-- # First animal box -->
+
+        <img src="assets/teer_animal.png" alt="طير" width="160">  
+        <!-- # Bird image -->
+
+        <button class="animals-btn" type="button" onclick="sayAnimal('طير')">
+          🔊 اسم الحيوان
+        </button>  
+        <!-- # Button that plays the animal name -->
+
+        <button class="animals-btn" type="button" onclick="infoAnimal('طير')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- # Button that gives information about the animal -->
+
+      </div>
+
+      <div class="animals-item">  
+      <!-- # Second animal box -->
+
+        <img src="assets/gazal_animal.png" alt="غزال" width="160">  
+        <!-- # Gazelle image -->
+
+        <button class="animals-btn" type="button" onclick="sayAnimal('غزال')">
+          🔊 اسم الحيوان
+        </button>  
+        <!-- # Plays gazelle name -->
+
+        <button class="animals-btn" type="button" onclick="infoAnimal('غزال')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- # Shows information about the gazelle -->
+
+      </div>
+
+      <div class="animals-item">  
+      <!-- # Third animal box -->
+
+        <img src="assets/naga_animal.png" alt="ناقة" width="160">  
+        <!-- # Camel image -->
+
+        <button class="animals-btn" type="button" onclick="sayAnimal('ناقة')">
+          🔊 اسم الحيوان
+        </button>  
+        <!-- # Plays camel name -->
+
+        <button class="animals-btn" type="button" onclick="infoAnimal('ناقة')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- # Shows camel information -->
+
+      </div>
+
+      <div class="animals-item">  
+      <!-- # Fourth animal box -->
+
+        <img src="assets/agrab_animal.png" alt="عقرب" width="160">  
+        <!-- # Scorpion image -->
+
+        <button class="animals-btn" type="button" onclick="sayAnimal('عقرب')">
+          🔊 اسم الحيوان
+        </button>  
+        <!-- # Plays scorpion name -->
+
+        <button class="animals-btn" type="button" onclick="infoAnimal('عقرب')">
+          ⭐ أعرف عنه
+        </button>  
+        <!-- # Shows scorpion information -->
+
+      </div>
+
+    </div>
+
+    <!-- # Action buttons section -->
+    <div class="animals-actions">  
+
+      <button class="animals-action-btn primary" type="button" onclick="startVoiceGame()">
+        يلا دورك
+      </button>  
+      <!-- # Starts the voice speaking game -->
+
+      <button class="animals-action-btn primary" type="button" onclick="startAnimalsQuiz()">
+        ابدأ
+      </button>  
+      <!-- # Starts the animals quiz -->
+
+      <button class="animals-action-btn" type="button" onclick="loadScreen('home')">
+        رجوع
+      </button>  
+      <!-- # Returns to the home screen -->
+
+    </div>
+
+    <div id="voice-game" style="margin-top:16px;"></div>  
+    <!-- # Area where the voice game will appear dynamically -->
+
+  </div>
+</div>
+
+<div id="fireworks-popup" class="hidden">  
+<!-- # Hidden popup for celebration -->
+
+  <div class="popup-content">🎉 مافيك حيله، كفو شكلك فاهم 🎉</div>  
+  <!-- # Message shown when the child performs well -->
+
+</div>
